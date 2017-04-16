@@ -3,4 +3,4 @@ Application for creating, editing, building Visual Studio C# Windows Form projec
 
 After completing step described in section "Build and install" - Visual Explorer solution in Visual Studio is presented below
 
-[[Images\main.png]]
+[[Images/mains.png]]
