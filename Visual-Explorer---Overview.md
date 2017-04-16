@@ -3,4 +3,4 @@ Application for creating, editing, building Visual Studio C# Windows Form projec
 
 After completing step described in section "Build and install" - Visual Explorer solution in Visual Studio is presented below
 
-![](https://raw.githubusercontent.com/wiki/[ve-2016]/[ve-2016]/[Images/mains.png])
+![](https://github.com/VE-2016/VE-2016.wiki.git/Images/mains.png)
