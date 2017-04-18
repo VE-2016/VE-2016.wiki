@@ -5,3 +5,5 @@ Application for creating, editing, building Visual Studio C# Windows Form projec
 After completing steps described in section "Build and install" - Visual Explorer solution in Visual Studio is presented below
 
 [[mains.png]]
+
+On the right side of the application main window - Solution Explorer view of the Visual Studio Explorer.
