@@ -6,7 +6,7 @@
 4. Run solution VSExplorer.
 
 ## Install from binary
-1. Download binary msi installer from
+1. Download binary msi installer from [Visual Studio Marketplace Installer](https://marketplace.visualstudio.com/items?itemName=gkjyi.VisualStudioExplorer)
 2. Run installer and install in selected folder
 3. Run VSExplorer from selected folder
 
