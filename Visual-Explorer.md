@@ -2,7 +2,7 @@ Welcome to the VE-2016 wiki!
 
 Visual Expolorer is extension Application for creating, editing, building Visual Studio C# Windows Form projects.
 
-Functionality
+### Functionality
 
 - create new project
 - add c# files
@@ -10,7 +10,7 @@ Functionality
 - build project
 - run exec 
 
-Technologies
+### Technologies
 - Roslyn
 - DockPanel Suite
 - NRefactory
