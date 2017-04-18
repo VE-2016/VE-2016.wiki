@@ -7,3 +7,5 @@ After completing steps described in section "Build and install" - Visual Explore
 [[mains.png]]
 
 On the right side of the application main window - Solution Explorer view of the Visual Studio Explorer.
+
+On the left side - Server Explorer component.
